@@ -7,6 +7,9 @@ nothing else will be updated here, until something that dose something useful is
 
 The real help file will remain at the real location in real endless sky repo here on git ....  
 
+
+whats different so far not much but plans and what has been done is listed below .
+
 ...    Changed to a Qscrollbox for the parent i think thats the right term ... 
 This is a slight improvement now [ and not what i was after, but it turned out to be useful ]... i have not got hazards in there yet ...  but the window can be resized now anyway .. 
  
